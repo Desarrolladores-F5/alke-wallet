@@ -1,0 +1,83 @@
+/*   Proyecto ALKE WALLET - CSS Base*/
+
+/* Tipografía general */
+body {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+  min-height: 100vh;
+}
+
+/* Contenedores principales */
+.login-card,
+.menu-box,
+.deposit-box,
+.send-box,
+.mov-box {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  width: 100%;
+  max-width: 520px;   /* acá agrando o achico los contenedores de los html */
+}
+
+/* Títulos */
+h2 {
+  font-weight: 600;
+  color: #0d6efd;
+}
+
+/* Botones principales */
+.btn-primary {
+  background-color: #0d6efd;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+}
+
+/* Botones secundarios */
+.btn-secondary {
+  background-color: #6c757d;
+  border: none;
+}
+
+.btn-secondary:hover {
+  background-color: #5c636a;
+}
+
+/* Saldo en menú */
+.balance {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #198754;
+}
+
+/* Listas de contactos y movimientos */
+.list-group-item {
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+/* Contactos */
+.contact-name {
+  font-weight: 600;
+}
+
+.contact-details {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+/* Movimientos */
+.movement-income {
+  color: #198754;
+  font-weight: 500;
+}
+
+.movement-expense {
+  color: #dc3545;
+  font-weight: 500;
+}

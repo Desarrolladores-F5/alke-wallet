@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Wallet - Depositar</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  
+</head>
+
+<body class="d-flex align-items-center justify-content-center">  <!-- acá dejo centrado todo el container -->
+
+  <div class="deposit-box">
+    <h2 class="text-center mb-4">Depositar</h2>
+
+    <form id="depositForm">
+
+      <div class="form-group">
+        <label>Monto a depositar</label>
+        <input type="number" class="form-control" id="depositAmount" required>
+      </div>
+
+      <!-- Una Alerta -->
+      <div id="depositAlert" class="alert alert-success mt-3" style="display:none;">
+        ✅ Depósito realizado con éxito
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block mt-3">
+        Realizar depósito
+      </button>
+
+      <a href="menu.html" class="btn btn-secondary btn-block mt-2">
+        Volver al Menú
+      </a>
+
+    </form>
+
+  </div>
+  <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+
+  <script src="js/app.js"></script>
+
+</body>
+</html>

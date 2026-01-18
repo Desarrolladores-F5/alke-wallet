@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Wallet - Enviar Dinero</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body class="d-flex align-items-center justify-content-center">  <!-- acá dejo centrado todo el container -->
+  <div class="send-box">
+    <h2 class="text-center mb-4">Enviar Dinero</h2>
+
+    <form>
+      <div class="form-group">
+        <label for="searchContact">Buscar en la agenda de transferencias:</label>
+        <input type="text" class="form-control" id="searchContact" placeholder="Search contact">
+      </div>
+
+      <!-- Botón que abre el modal -->
+      <button type="button" class="btn btn-primary btn-block mb-3" data-toggle="modal" data-target="#addContactModal">
+        Agregar nuevo contacto
+      </button>
+
+      <h4 class="mb-3">Contactos</h4>
+      <ul id="contactList" class="list-group mb-3">
+        <li class="list-group-item">
+          <span class="contact-name">Juan Perez</span>
+          <span class="contact-details">CBU: 123456789, Alias: Pepito Tv, Banco: Banco Estado</span>
+        </li>
+        <li class="list-group-item">
+          <span class="contact-name">Marcelo Ríos</span>
+          <span class="contact-details">CBU: 987654321, Alias: Chino, Banco: Banco Santander</span>
+        </li>
+      </ul>
+
+      <button type="submit" class="btn btn-primary btn-block mb-3">Enviar dinero</button>
+
+      <div id="sendAlert" class="alert alert-success mt-3" style="display:none;"> <!-- Una alerta  -->
+        💸 Transferencia realizada correctamente
+      </div>
+
+      <a href="menu.html" class="btn btn-secondary btn-block">Volver al Menú Principal</a>
+    </form>
+  </div>
+
+  <!-- MODAL: Agregar contacto -->
+  <div class="modal fade" id="addContactModal" tabindex="-1" role="dialog" aria-labelledby="addContactModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h5 class="modal-title" id="addContactModalLabel">Agregar nuevo contacto</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <form id="addContactForm">
+            <div class="form-group">
+              <label for="contactName">Nombre</label>
+              <input type="text" class="form-control" id="contactName" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contactCbu">CBU</label>
+              <input type="text" class="form-control" id="contactCbu" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contactAlias">Alias</label>
+              <input type="text" class="form-control" id="contactAlias">
+            </div>
+
+            <div class="form-group">
+              <label for="contactBank">Banco</label>
+              <input type="text" class="form-control" id="contactBank" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Guardar contacto</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts que necesito para Bootstrap 4 Modal -->
+  <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>  
+
+  <script src="js/app.js"></script>
+
+</body>
+</html>
